@@ -2,7 +2,7 @@
 
 A full-stack, role-based **Student Management System** built using **Java EE (Servlets & JSP)**, **JDBC**, and **MySQL**, designed to streamline academic administration, attendance tracking, marks management, and fee receipt generation.
 
-> **Source Code Access:** Full source code is maintained in a private repository ([`student-management-system`](https://github.com/Sagar03-giri/student-management-system)) to protect portfolio integrity and is available upon request during technical interviews.
+> **Source Code:** Complete source code is maintained in a private repository (`https://github.com/Sagar03-giri/student-management-system`) and is available for walkthrough or review upon request during interviews.
 
 ---
 
