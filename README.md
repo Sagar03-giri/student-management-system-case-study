@@ -2,7 +2,7 @@
 
 A full-stack, role-based **Student Management System** built using **Java EE (Servlets & JSP)**, **JDBC**, and **MySQL**, designed to streamline academic administration, attendance tracking, marks management, and fee receipt generation.
 
-> **Note:** Full source code is maintained in a private repository (`student-management-system`) to protect academic/portfolio integrity and is available upon request during technical interviews.
+> **Source Code Access:** Full source code is maintained in a private repository ([`student-management-system`](https://github.com/Sagar03-giri/student-management-system)) to protect portfolio integrity and is available upon request during technical interviews.
 
 ---
 
@@ -43,6 +43,19 @@ Follows a clean **MVC (Model–View–Controller) + DAO** pattern:
 
 ---
 
-## Screenshots
+## Application Screenshots
 
-*(Add UI screenshots here: Login Page, Admin Dashboard, Fee Payment & Receipt Print View, Student Dashboard)*
+### 1. Role-Based Login Page
+![Login Page](Login.png)
+
+### 2. Admin Dashboard
+![Admin Dashboard](Admin_dash.png)
+
+### 3. Student Management (Admin View)
+![Admin Student Management](Admin_student.png)
+
+### 4. Student Attendance & Academic View
+![Student Attendance](Student_attendece.png)
+
+### 5. Password Update Workflow
+![Change Password](Change_pass.png)
